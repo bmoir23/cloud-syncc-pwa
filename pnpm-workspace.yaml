@@ -1,0 +1,6 @@
+packages:
+  - templates/*
+  - packages/*
+
+onlyBuiltDependencies:
+  - '@tailwindcss/oxide'
